@@ -1,0 +1,13 @@
+{
+  "name": "dailydose-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "تطبيق ديلي دوز لأندرويد: الإدارة والكاشير والمطبخ والصالة في تطبيق واحد",
+  "dependencies": {
+    "@capacitor/core": "^9.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^9.2.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "appId": "com.primeview.dailydose",
+  "appName": "ديلي دوز",
+  "webDir": "www",
+  "server": {
+    "url": "https://jadkraeem.github.io/daily-dose/app.html",
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#032e24"
+  }
+}

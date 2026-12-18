@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ديلي دوز</string>
+    <string name="title_activity_main">ديلي دوز</string>
+    <string name="package_name">com.primeview.dailydose</string>
+    <string name="custom_url_scheme">com.primeview.dailydose</string>
+</resources>
